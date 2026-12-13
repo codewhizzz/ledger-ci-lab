@@ -9,4 +9,5 @@ test('discount only', () => {
   assert.strictEqual(calculateTotal({ quantity: 2, unitPrice: 100, discountPercent: 10 }), 180);
 });
 test('discount comes off before tax', () => {
-  assert.strictEqual(calculateTotal({ quantity: 2, unitPrice: 100, discountPercent: 10, taxPercent: 5 }}, 189);
+  assert.strictEqual(calculateTotal({ quantity: 2, unitPrice: 100, discountPercent: 10, taxPercent: 5 }), 189);
+});
